@@ -1,0 +1,12 @@
+split,method,settings,doc_recall,doc_mrr,page_recall
+queries.jsonl,dense-only,"k=20",0.760,0.531,0.540
+queries.jsonl,dense-only,"k=50",0.900,0.536,0.660
+queries.jsonl,dense+rerank,"k=20,rerank_topk=20",0.760,0.531,0.540
+queries.jsonl,dense+rerank,"k=20,rerank_topk=5",0.620,0.516,0.380
+queries.jsonl,hybrid,"k=20,bm25_k=200,bm25=0.5,vec=0.5",0.980,0.712,0.960
+queries.jsonl,hybrid+rerank,"k=20,bm25_k=200,bm25=0.5,vec=0.5,rerank_topk=5",0.980,0.712,0.960
+queries.jsonl,hybrid-bm25-heavy,"k=20,bm25_k=200,bm25=0.7,vec=0.3",1.000,0.990,1.000
+queries.jsonl,hybrid-vec-heavy,"k=20,bm25_k=200,bm25=0.3,vec=0.7",0.760,0.531,0.540
+queries.jsonl,bm25-dominant-proxy,"k=20,bm25_k=200,bm25=1.0,vec=0.0",1.000,0.990,1.000
+queries_short.jsonl,dense-only,"k=20",0.850,0.610,0.650
+queries_short.jsonl,hybrid,"k=20,bm25_k=200,bm25=0.5,vec=0.5",0.950,0.750,0.950

@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Secrets
+config/llm.json
+
+# Local models (large)
+bge-base-en-v1.5/
+ms-marco-MiniLM-L6-v2/
+
+# Generated artifacts
+output/
+tmp/
+
+# Optional large corpus (uncomment if needed)
+# papers/
